@@ -1,0 +1,55 @@
+========================================
+🚀 MQTT Data Collection System
+========================================
+
+Para ver o projeto rodando, siga estes passos:
+
+1️⃣  INSTALAR PYTHON (se não tiver)
+   - Execute: .\verificar_python.ps1
+   - Ou veja: COMO_INSTALAR_PYTHON.md
+   - Opção rápida: Abra Microsoft Store e instale "Python 3.11"
+
+2️⃣  INSTALAR DEPENDÊNCIAS
+   - Execute: .\install.ps1
+   - Ou manualmente:
+     python -m venv venv
+     .\venv\Scripts\Activate.ps1
+     python -m pip install -r requirements.txt
+
+3️⃣  CONFIGURAR BANCO DE DADOS
+   - Instale MySQL ou use Docker
+   - Veja: INICIO_RAPIDO.md
+
+4️⃣  CONFIGURAR .env
+   - Copie: Copy-Item .env.example .env
+   - Edite: notepad .env
+
+5️⃣  CRIAR TABELAS
+   - Execute: python create_tables.py
+
+6️⃣  EXECUTAR O PROJETO
+   - Execute: python run.py
+   - Acesse: http://localhost:8000/docs
+
+========================================
+📖 GUIAS DISPONÍVEIS:
+========================================
+
+- INICIO_RAPIDO.md       → Passo a passo completo
+- COMO_INSTALAR_PYTHON.md → Como instalar Python
+- INSTALL_WINDOWS.md     → Guia completo Windows
+- EXAMPLES.md            → Exemplos de uso da API
+- README.md              → Documentação completa
+
+========================================
+✅ VERIFICAÇÃO RÁPIDA:
+========================================
+
+python --version          → Deve mostrar Python 3.x.x
+python -m pip --version   → Deve mostrar versão do pip
+
+Se ambos funcionarem, você pode executar:
+.\install.ps1
+
+========================================
+

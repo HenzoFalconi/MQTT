@@ -1,0 +1,44 @@
+========================================
+RESUMO DA INSTALACAO
+========================================
+
+STATUS: Dependencias instaladas com sucesso!
+
+O que foi feito:
+1. Ambiente virtual criado (venv/)
+2. Todas as dependencias instaladas
+3. Arquivo .env configurado
+
+========================================
+COMO EXECUTAR O PROJETO
+========================================
+
+1. Ative o ambiente virtual:
+   .\venv\Scripts\Activate.ps1
+
+2. Execute o projeto:
+   python run.py
+
+3. Acesse no navegador:
+   http://localhost:8000/docs
+
+========================================
+NOTAS IMPORTANTES
+========================================
+
+- A aplicacao vai iniciar mesmo sem MySQL configurado
+- A API funcionara normalmente
+- O consumidor MQTT so salva dados se o MySQL estiver configurado
+- Para configurar MySQL, edite o arquivo .env
+
+========================================
+PROXIMOS PASSOS
+========================================
+
+1. Execute: python run.py
+2. Abra: http://localhost:8000/docs
+3. Teste os endpoints da API
+4. Configure MySQL se quiser salvar dados MQTT
+
+========================================
+
