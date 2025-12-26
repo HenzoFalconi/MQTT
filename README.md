@@ -307,8 +307,8 @@ Este projeto está sob a licença MIT. Veja o arquivo `LICENSE` para mais detalh
 ## 👤 Autor
 
 **Seu Nome**
-- GitHub: [@seu-usuario](https://github.com/seu-usuario)
-- Email: seu-email@example.com
+- GitHub: [HenzoFalconi](https://github.com/HenzoFalconi)
+- Email: henzofalconi@gmail.com
 
 ## 🙏 Agradecimentos
 
